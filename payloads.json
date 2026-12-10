@@ -13,6 +13,19 @@
       "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
       "author": "manos555555",
       "source": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.1.1"
+    },
+    {
+      "id": "pbs-payload",
+      "name": "PBS Payload",
+      "filename": "PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "url": "https://github.com/seregonwar/PBS-Payload/releases/download/v0.4.0-beta.11/PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "description": "PlayStation Broadcast Stream: streams the console video and audio to a browser on the LAN (http://<console-ip>:7520/), records on the console, browser controller. Beta.",
+      "version": "v0.4.0-beta.11",
+      "last_update": "2026-11-29",
+      "category": "Utilities",
+      "checksum": "3986700ed0f2f93c126f06966ba0c128b685026a0ca58cc7018484d73ded8bbd",
+      "author": "seregonwar",
+      "source": "https://github.com/seregonwar/PBS-Payload/releases/tag/v0.4.0-beta.11"
     }
   ]
 }

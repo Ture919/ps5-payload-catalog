@@ -35,6 +35,8 @@ def sha256_of(url):
 
 def build_entry(src):
     releases = api("https://api.github.com/repos/%s/releases?per_page=30" % src["repo"])
+    # The API does not always list releases newest first (e.g. seregonwar/PBS-Payload): sort by publication date.
+    releases.sort(key=lambda r: r.get("published_at") or r.get("created_at") or "", reverse=True)
     pattern = re.compile(src["asset"])
     for rel in releases:
         if rel.get("draft") or (rel.get("prerelease") and not src.get("prerelease")):

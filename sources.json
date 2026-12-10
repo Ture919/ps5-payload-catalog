@@ -8,5 +8,15 @@
     "category": "Utilities",
     "author": "manos555555",
     "description": "On-console server for PS5 Suite (file transfer, game mount/launch, saves, system monitor). Client and payload versions must match."
+  },
+  {
+    "id": "pbs-payload",
+    "name": "PBS Payload",
+    "repo": "seregonwar/PBS-Payload",
+    "asset": "^PBS-Payload-.*-ps5[.]elf$",
+    "prerelease": true,
+    "category": "Utilities",
+    "author": "seregonwar",
+    "description": "PlayStation Broadcast Stream: streams the console video and audio to a browser on the LAN (http://<console-ip>:7520/), records on the console, browser controller. Beta."
   }
 ]

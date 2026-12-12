@@ -18,5 +18,15 @@
     "category": "Utilities",
     "author": "seregonwar",
     "description": "PlayStation Broadcast Stream: streams the console video and audio to a browser on the LAN (http://<console-ip>:7520/), records on the console, browser controller. Beta."
+  },
+  {
+    "id": "fc27-squad-updater",
+    "name": "FC27 Squad Updater",
+    "repo": "imanrep/fc27squadupdater",
+    "asset": "^fc27-squad-updater[.]elf$",
+    "prerelease": false,
+    "category": "Utilities",
+    "author": "imanrep",
+    "description": "EA SPORTS FC 27 (PPSA34015): leave it running, open the game; it downloads the latest official PS5 roster and updates your Squads save. Needs a saved squad file and internet on the console."
   }
 ]

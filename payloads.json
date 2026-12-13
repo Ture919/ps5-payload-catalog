@@ -31,14 +31,14 @@
       "id": "fc27-squad-updater",
       "name": "FC27 Squad Updater",
       "filename": "fc27-squad-updater.elf",
-      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.0.1/fc27-squad-updater.elf",
+      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.1.0/fc27-squad-updater.elf",
       "description": "EA SPORTS FC 27 (PPSA34015): leave it running, open the game; it downloads the latest official PS5 roster and updates your Squads save. Needs a saved squad file and internet on the console.",
-      "version": "v1.0.1",
-      "last_update": "2026-11-29",
+      "version": "v1.1.0",
+      "last_update": "2026-12-13",
       "category": "Utilities",
-      "checksum": "12c7dae9558f949c5048a2ff3cd0f642a7a07c8441601fa8c8560a16f18e4edc",
+      "checksum": "1869201ca29dd85f24c18db2c939ae25d988d722a131b0b0f338ded2af5360f0",
       "author": "imanrep",
-      "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/v1.0.1"
+      "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/v1.1.0"
     }
   ]
 }

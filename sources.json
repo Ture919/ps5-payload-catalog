@@ -28,5 +28,17 @@
     "category": "Utilities",
     "author": "imanrep",
     "description": "EA SPORTS FC 27 (PPSA34015): leave it running, open the game; it downloads the latest official PS5 roster and updates your Squads save. Needs a saved squad file and internet on the console."
+  },
+  {
+    "id": "kstuff-ng-1.02",
+    "name": "kstuff-ng 1.02",
+    "repo": "EchoStretch/kstuff-ng",
+    "tag": "v1.02",
+    "asset": "^kstuff[.]elf$",
+    "filename": "kstuff-ng_v1.02.elf",
+    "prerelease": false,
+    "category": "Jailbreak",
+    "author": "EchoStretch",
+    "description": "kstuff-ng pinned to v1.02 (official release), kept as a fallback: some users on kstuff-ng issue #37 report kernel panics with v1.04 and stay on v1.02/v1.03. Do not run together with another kstuff."
   }
 ]

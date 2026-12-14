@@ -39,6 +39,19 @@
       "checksum": "1869201ca29dd85f24c18db2c939ae25d988d722a131b0b0f338ded2af5360f0",
       "author": "imanrep",
       "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/v1.1.0"
+    },
+    {
+      "id": "kstuff-ng-1.02",
+      "name": "kstuff-ng 1.02",
+      "filename": "kstuff-ng_v1.02.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "description": "kstuff-ng pinned to v1.02 (official release), kept as a fallback: some users on kstuff-ng issue #37 report kernel panics with v1.04 and stay on v1.02/v1.03. Do not run together with another kstuff.",
+      "version": "v1.02",
+      "last_update": "2026-12-02",
+      "category": "Jailbreak",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02"
     }
   ]
 }

@@ -34,7 +34,10 @@ def sha256_of(url):
 
 
 def build_entry(src):
-    releases = api("https://api.github.com/repos/%s/releases?per_page=30" % src["repo"])
+    if src.get("tag"):  # pinned to one release (e.g. an older, more stable version)
+        releases = [api("https://api.github.com/repos/%s/releases/tags/%s" % (src["repo"], src["tag"]))]
+    else:
+        releases = api("https://api.github.com/repos/%s/releases?per_page=30" % src["repo"])
     # The API does not always list releases newest first (e.g. seregonwar/PBS-Payload): sort by publication date.
     releases.sort(key=lambda r: r.get("published_at") or r.get("created_at") or "", reverse=True)
     pattern = re.compile(src["asset"])
@@ -52,7 +55,7 @@ def build_entry(src):
         return {
             "id": src["id"],
             "name": src["name"],
-            "filename": asset["name"],
+            "filename": src.get("filename") or asset["name"],
             "url": asset["browser_download_url"],
             "description": src.get("description", ""),
             "version": rel["tag_name"],

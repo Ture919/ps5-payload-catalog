@@ -56,15 +56,15 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng p2k",
-      "filename": "kstuff-ng-p2k-1.05.1.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.05-p2k.1/kstuff-ng-p2k-1.05.1.elf",
+      "filename": "kstuff-ng-p2k-1.05.2.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.05-p2k.2/kstuff-ng-p2k-1.05.2.elf",
       "description": "Pharaoh2k fork of kstuff-ng (latest release). Users on kstuff-ng issue #37 report no kernel panics with it where official v1.04 panicked. Do not run together with another kstuff.",
-      "version": "v1.05-p2k.1",
+      "version": "v1.05-p2k.2",
       "last_update": "2026-12-17",
       "category": "Jailbreak",
-      "checksum": "7243012b97887880d4862f1523ab92b9cbde790b79914162b9936f46f090bba9",
+      "checksum": "a0829f2e26d8615cb34d033c101d118f03894a15d611f034ac0b1b0962817af5",
       "author": "Pharaoh2k",
-      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.05-p2k.1"
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.05-p2k.2"
     }
   ]
 }

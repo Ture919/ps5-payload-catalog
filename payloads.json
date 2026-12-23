@@ -41,6 +41,32 @@
       "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/v1.1.0"
     },
     {
+      "id": "grandtheftmenu",
+      "name": "GrandTheftMenu (GTM)",
+      "filename": "GTM_Loader.elf",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_Loader.elf",
+      "description": "GTA VI mod menu, story mode only, for game version 01.002.001 (PPSA38500). Launch before starting the game; open with L3+R3+L1+R1. Without ViceTuner. Send only one GTM loader.",
+      "version": "v0.9.0",
+      "last_update": "2026-12-18",
+      "category": "Mods",
+      "checksum": "ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb",
+      "author": "APOTHEKKER",
+      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.0"
+    },
+    {
+      "id": "grandtheftmenu-vicetuner",
+      "name": "GrandTheftMenu + ViceTuner",
+      "filename": "GTM_VT_Loader.elf",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM%2BVT_Loader.elf",
+      "description": "Same GTA VI mod menu with its own modified ViceTuner built in (120 Hz, frame generation, web page on port 6160). For game version 01.002.001 (PPSA38500), story mode only. Launch before starting the game. Send only one GTM loader.",
+      "version": "v0.9.0",
+      "last_update": "2026-12-18",
+      "category": "Mods",
+      "checksum": "e6c2cf469c6905a990431bede2cc990d4593c153176787622280877425d8788f",
+      "author": "APOTHEKKER",
+      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.0"
+    },
+    {
       "id": "kstuff-ng-1.02",
       "name": "kstuff-ng 1.02",
       "filename": "kstuff-ng_v1.02.elf",

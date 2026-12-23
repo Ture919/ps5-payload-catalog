@@ -30,6 +30,27 @@
     "description": "EA SPORTS FC 27 (PPSA34015): leave it running, open the game; it downloads the latest official PS5 roster and updates your Squads save. Needs a saved squad file and internet on the console."
   },
   {
+    "id": "grandtheftmenu",
+    "name": "GrandTheftMenu (GTM)",
+    "repo": "APOTHEKKER/GrandTheftMenu",
+    "asset": "^GTM_Loader[.]elf$",
+    "prerelease": false,
+    "category": "Mods",
+    "author": "APOTHEKKER",
+    "description": "GTA VI mod menu, story mode only, for game version 01.002.001 (PPSA38500). Launch before starting the game; open with L3+R3+L1+R1. Without ViceTuner. Send only one GTM loader."
+  },
+  {
+    "id": "grandtheftmenu-vicetuner",
+    "name": "GrandTheftMenu + ViceTuner",
+    "repo": "APOTHEKKER/GrandTheftMenu",
+    "asset": "^GTM[+]VT_Loader[.]elf$",
+    "filename": "GTM_VT_Loader.elf",
+    "prerelease": false,
+    "category": "Mods",
+    "author": "APOTHEKKER",
+    "description": "Same GTA VI mod menu with its own modified ViceTuner built in (120 Hz, frame generation, web page on port 6160). For game version 01.002.001 (PPSA38500), story mode only. Launch before starting the game. Send only one GTM loader."
+  },
+  {
     "id": "kstuff-ng-1.02",
     "name": "kstuff-ng 1.02",
     "repo": "EchoStretch/kstuff-ng",

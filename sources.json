@@ -71,5 +71,15 @@
     "category": "Jailbreak",
     "author": "Pharaoh2k",
     "description": "Pharaoh2k fork of kstuff-ng (latest release). Users on kstuff-ng issue #37 report no kernel panics with it where official v1.04 panicked. Do not run together with another kstuff."
+  },
+  {
+    "id": "native-kfc-store",
+    "name": "Native KFC Store",
+    "repo": "Movinggun/ps5-native-kfc-store",
+    "asset": "^NativeStore[.]elf$",
+    "prerelease": true,
+    "category": "Utilities",
+    "author": "Movinggun",
+    "description": "Shows your own PKG catalog inside the original PlayStation Store. Needs the matching backend running on a PC or NAS (default port 4178). Load on a fresh boot with the Store closed, wait for Catalog ready, then open the Store. Preview, tested by the author on firmware 13.20 only."
   }
 ]

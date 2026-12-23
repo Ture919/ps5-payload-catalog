@@ -91,6 +91,19 @@
       "checksum": "a0829f2e26d8615cb34d033c101d118f03894a15d611f034ac0b1b0962817af5",
       "author": "Pharaoh2k",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.05-p2k.2"
+    },
+    {
+      "id": "native-kfc-store",
+      "name": "Native KFC Store",
+      "filename": "NativeStore.elf",
+      "url": "https://github.com/Movinggun/ps5-native-kfc-store/releases/download/v0.2.0/NativeStore.elf",
+      "description": "Shows your own PKG catalog inside the original PlayStation Store. Needs the matching backend running on a PC or NAS (default port 4178). Load on a fresh boot with the Store closed, wait for Catalog ready, then open the Store. Preview, tested by the author on firmware 13.20 only.",
+      "version": "v0.2.0",
+      "last_update": "2026-12-23",
+      "category": "Utilities",
+      "checksum": "4d5d6bab8e746ababebfdcee1bd11847007736b1580367c713821444ba231be5",
+      "author": "Movinggun",
+      "source": "https://github.com/Movinggun/ps5-native-kfc-store/releases/tag/v0.2.0"
     }
   ]
 }

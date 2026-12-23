@@ -44,27 +44,27 @@
       "id": "grandtheftmenu",
       "name": "GrandTheftMenu (GTM)",
       "filename": "GTM_Loader.elf",
-      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_Loader.elf",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.5/GTM_Loader.elf",
       "description": "GTA VI mod menu, story mode only, for game version 01.002.001 (PPSA38500). Launch before starting the game; open with L3+R3+L1+R1. Without ViceTuner. Send only one GTM loader.",
-      "version": "v0.9.0",
-      "last_update": "2026-12-18",
+      "version": "v0.9.5",
+      "last_update": "2026-12-23",
       "category": "Mods",
-      "checksum": "ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb",
+      "checksum": "ebff2181dc107fa053c1c6e555bc161ad3ce3aaa2d32c2efb845761a47d23fa3",
       "author": "APOTHEKKER",
-      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.0"
+      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.5"
     },
     {
       "id": "grandtheftmenu-vicetuner",
       "name": "GrandTheftMenu + ViceTuner",
       "filename": "GTM_VT_Loader.elf",
-      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM%2BVT_Loader.elf",
+      "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.5/GTM%2BVT_Loader.elf",
       "description": "Same GTA VI mod menu with its own modified ViceTuner built in (120 Hz, frame generation, web page on port 6160). For game version 01.002.001 (PPSA38500), story mode only. Launch before starting the game. Send only one GTM loader.",
-      "version": "v0.9.0",
-      "last_update": "2026-12-18",
+      "version": "v0.9.5",
+      "last_update": "2026-12-23",
       "category": "Mods",
-      "checksum": "e6c2cf469c6905a990431bede2cc990d4593c153176787622280877425d8788f",
+      "checksum": "979a05b081a23947840425d1dd6b8ae065707b06a0e33c51d30a844761820b36",
       "author": "APOTHEKKER",
-      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.0"
+      "source": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.5"
     },
     {
       "id": "kstuff-ng-1.02",

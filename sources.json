@@ -1,5 +1,16 @@
 [
   {
+    "id": "elkerninostuff-14xx",
+    "name": "ElKerninoStuff (kstuff 14.xx)",
+    "repo": "Fenix46/kstuff-ng-14.xx",
+    "asset": "^kstuff[.]elf$",
+    "filename": "ElKerninoStuff.elf",
+    "prerelease": false,
+    "category": "Jailbreak",
+    "author": "Fenix46, BreadJS",
+    "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff."
+  },
+  {
     "id": "ps5-suite-server",
     "name": "PS5 Suite server",
     "repo": "manos555555/PS5-Suite",

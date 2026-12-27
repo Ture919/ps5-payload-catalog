@@ -15,6 +15,19 @@
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.6"
     },
     {
+      "id": "kstuff-14.00-freejefff",
+      "name": "kstuff-ng 14.00 (FreeJefff)",
+      "filename": "kstuff-14.00.elf",
+      "url": "https://raw.githubusercontent.com/FreeJefff/Kstuff.elf-14.00-unofficial/0a8634807dc0477dfd146bd8fd0bd38c83cbb107/kstuff-14.00.elf",
+      "description": "ONLY for firmware 14.00 (14.10 not tested by the author). Unofficial build of the mja00 kstuff-ng 14.00 branch. Do not run together with another kstuff.",
+      "version": "2026-12-22 (0a86348)",
+      "last_update": "2026-12-22",
+      "category": "Jailbreak",
+      "checksum": "bc0bf2f619c425f6923aa342023e4fb4c596e19bf2e0c313bf8850d707bec026",
+      "author": "FreeJefff, mja00",
+      "source": "https://github.com/FreeJefff/Kstuff.elf-14.00-unofficial"
+    },
+    {
       "id": "elnino-autoloader",
       "name": "ElNino Autoloader",
       "filename": "eymenhuda-elninoautoloader.elf",

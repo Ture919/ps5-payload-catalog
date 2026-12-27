@@ -11,6 +11,15 @@
     "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff."
   },
   {
+    "id": "kstuff-14.00-freejefff",
+    "name": "kstuff-ng 14.00 (FreeJefff)",
+    "repo": "FreeJefff/Kstuff.elf-14.00-unofficial",
+    "path": "kstuff-14.00.elf",
+    "category": "Jailbreak",
+    "author": "FreeJefff, mja00",
+    "description": "ONLY for firmware 14.00 (14.10 not tested by the author). Unofficial build of the mja00 kstuff-ng 14.00 branch. Do not run together with another kstuff."
+  },
+  {
     "id": "elnino-autoloader",
     "name": "ElNino Autoloader",
     "repo": "eymenhuda/elnino-autoloader",

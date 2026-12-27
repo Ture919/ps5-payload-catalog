@@ -12,3 +12,4 @@ listed in `sources.json` (version, download URL and SHA-256 from the release ass
 Files are downloaded from the original GitHub releases; nothing is re-hosted here.
 
 To add a payload, add an entry to `sources.json` (`repo`, `asset` regex, `prerelease`).
+If a project has no releases, use `path` (file in the repository) instead of `asset`.

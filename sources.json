@@ -11,6 +11,16 @@
     "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff."
   },
   {
+    "id": "elnino-autoloader",
+    "name": "ElNino Autoloader",
+    "repo": "eymenhuda/elnino-autoloader",
+    "asset": "^eymenhuda-elninoautoloader[.]elf$",
+    "prerelease": false,
+    "category": "Jailbreak",
+    "author": "eymenhuda",
+    "description": "ElNino autoloader by eymenhuda. See the project page for instructions and supported firmware. Not tested by the maintainer of this catalog."
+  },
+  {
     "id": "ps5-suite-server",
     "name": "PS5 Suite server",
     "repo": "manos555555/PS5-Suite",

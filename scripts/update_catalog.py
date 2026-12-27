@@ -33,32 +33,7 @@ def sha256_of(url):
     return h.hexdigest()
 
 
-def build_file_entry(src):
-    """Payload committed in the repository itself ("path"), no releases: pinned to the last commit that changed it."""
-    commits = api("https://api.github.com/repos/%s/commits?per_page=1&path=%s" % (src["repo"], src["path"]))
-    if not commits:
-        raise ValueError("no commit for %s" % src["path"])
-    sha = commits[0]["sha"]
-    url = "https://raw.githubusercontent.com/%s/%s/%s" % (src["repo"], sha, src["path"])
-    date = commits[0]["commit"]["committer"]["date"][:10]
-    return {
-        "id": src["id"],
-        "name": src["name"],
-        "filename": src.get("filename") or src["path"].rsplit("/", 1)[-1],
-        "url": url,
-        "description": src.get("description", ""),
-        "version": src.get("version") or "%s (%s)" % (date, sha[:7]),
-        "last_update": date,
-        "category": src.get("category", "Uncategorized"),
-        "checksum": sha256_of(url),
-        "author": src.get("author", ""),
-        "source": "https://github.com/%s" % src["repo"],
-    }
-
-
 def build_entry(src):
-    if src.get("path"):
-        return build_file_entry(src)
     if src.get("tag"):  # pinned to one release (e.g. an older, more stable version)
         releases = [api("https://api.github.com/repos/%s/releases/tags/%s" % (src["repo"], src["tag"]))]
     else:

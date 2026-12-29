@@ -5,14 +5,14 @@
       "id": "elkerninostuff-14xx",
       "name": "ElKerninoStuff (kstuff 14.xx)",
       "filename": "ElKerninoStuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
       "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff.",
-      "version": "v0.1.7",
-      "last_update": "2026-12-28",
+      "version": "v0.1.8",
+      "last_update": "2026-12-29",
       "category": "Jailbreak",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da",
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
       "author": "Fenix46, BreadJS",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.7"
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.8"
     },
     {
       "id": "elnino-autoloader",
@@ -95,15 +95,15 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng p2k",
-      "filename": "kstuff-ng-p2k-1.06.2.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "filename": "kstuff-ng-p2k-1.06.3.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
       "description": "Pharaoh2k fork of kstuff-ng (latest release). Users on kstuff-ng issue #37 report no kernel panics with it where official v1.04 panicked. Do not run together with another kstuff.",
-      "version": "v1.06-p2k.2",
-      "last_update": "2026-12-28",
+      "version": "v1.06-p2k.3",
+      "last_update": "2026-12-29",
       "category": "Jailbreak",
-      "checksum": "defa79131e9d90c3c09c747daf3b88ed976950625d74d81c13cb1dc1681a94ca",
+      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
       "author": "Pharaoh2k",
-      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.06-p2k.2"
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/tag/v1.06-p2k.3"
     },
     {
       "id": "native-kfc-store",

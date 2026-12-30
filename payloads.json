@@ -31,14 +31,14 @@
       "id": "ps5-suite-server",
       "name": "PS5 Suite server",
       "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.2/ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
       "description": "On-console server for PS5 Suite (file transfer, game mount/launch, saves, system monitor). Client and payload versions must match.",
-      "version": "v8.2.2",
-      "last_update": "2026-12-26",
+      "version": "v8.3.0",
+      "last_update": "2026-12-29",
       "category": "Utilities",
-      "checksum": "6b6611e9d3c7cbee3e970d413962e83567609d3bdbdcc5ba786f473c31e72afa",
+      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
       "author": "manos555555",
-      "source": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.2.2"
+      "source": "https://github.com/manos555555/PS5-Suite/releases/tag/v8.3.0"
     },
     {
       "id": "pbs-payload",

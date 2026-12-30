@@ -5,14 +5,14 @@
       "id": "elkerninostuff-14xx",
       "name": "ElKerninoStuff (kstuff 14.xx)",
       "filename": "ElKerninoStuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
       "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff.",
-      "version": "v0.1.8",
-      "last_update": "2026-12-29",
+      "version": "v0.1.9",
+      "last_update": "2026-12-30",
       "category": "Jailbreak",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee",
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
       "author": "Fenix46, BreadJS",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.8"
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.9"
     },
     {
       "id": "elnino-autoloader",

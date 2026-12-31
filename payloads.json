@@ -18,14 +18,14 @@
       "id": "elnino-autoloader",
       "name": "ElNino Autoloader",
       "filename": "eymenhuda-elninoautoloader.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
       "description": "ElNino autoloader by eymenhuda. See the project page for instructions and supported firmware. Not tested by the maintainer of this catalog.",
-      "version": "elnino-v1.0.7",
-      "last_update": "2026-12-27",
+      "version": "elnino-v1.0.8",
+      "last_update": "2026-12-31",
       "category": "Jailbreak",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157",
       "author": "eymenhuda",
-      "source": "https://github.com/eymenhuda/elnino-autoloader/releases/tag/elnino-v1.0.7"
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases/tag/elnino-v1.0.8"
     },
     {
       "id": "ps5-suite-server",

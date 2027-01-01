@@ -5,14 +5,14 @@
       "id": "elkerninostuff-14xx",
       "name": "ElKerninoStuff (kstuff 14.xx)",
       "filename": "ElKerninoStuff.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "description": "ONLY for firmware 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. kstuff-ng continuation with FPKG and FSELF support, experimental. Wait for the 'FPKG patch installed successfully' notification before opening a game. Do not run together with another kstuff.",
-      "version": "v0.1.9",
-      "last_update": "2026-12-30",
+      "version": "v0.2.0",
+      "last_update": "2026-12-31",
       "category": "Jailbreak",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b",
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68",
       "author": "Fenix46, BreadJS",
-      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.1.9"
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/tag/v0.2.0"
     },
     {
       "id": "elnino-autoloader",
@@ -57,14 +57,14 @@
       "id": "fc27-squad-updater",
       "name": "FC27 Squad Updater",
       "filename": "fc27-squad-updater.elf",
-      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.1.0/fc27-squad-updater.elf",
+      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/1.11/fc27-squad-updater.elf",
       "description": "EA SPORTS FC 27 (PPSA34015): leave it running, open the game; it downloads the latest official PS5 roster and updates your Squads save. Needs a saved squad file and internet on the console.",
-      "version": "v1.1.0",
-      "last_update": "2026-12-13",
+      "version": "1.11",
+      "last_update": "2027-01-01",
       "category": "Utilities",
-      "checksum": "1869201ca29dd85f24c18db2c939ae25d988d722a131b0b0f338ded2af5360f0",
+      "checksum": "e89bd23b186650533bd1c50a47f19fc48a46b2b02c8b18e58302e2e523ad8bbb",
       "author": "imanrep",
-      "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/v1.1.0"
+      "source": "https://github.com/imanrep/fc27squadupdater/releases/tag/1.11"
     },
     {
       "id": "grandtheftmenu",
